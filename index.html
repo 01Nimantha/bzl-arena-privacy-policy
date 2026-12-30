@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Privacy Policy for BZL Arena: Battle Zone Local by Madhushan Studios. Learn how local multiplayer, game data, screenshots, rewarded ads and Google Play purchases are handled.">
+  <meta name="color-scheme" content="light">
+  <title>Privacy Policy | BZL Arena: Battle Zone Local</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --navy: #091321;
+      --navy-2: #152b40;
+      --ink: #172b3e;
+      --muted: #526579;
+      --blue: #075b87;
+      --cyan: #38bdf8;
+      --line: #dbe5ef;
+      --surface: #fff;
+      --tint: #eef6fb;
+      --page: #f3f6fa;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-padding-top: 1.5rem; }
+    body {
+      margin: 0;
+      background: var(--page);
+      color: var(--ink);
+      font: 1rem/1.72 system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+      overflow-wrap: anywhere;
+    }
+    a { color: var(--blue); text-decoration: underline; text-underline-offset: .2em; }
+    a:hover { color: #023d5d; }
+    a:focus-visible { outline: 3px solid #0284c7; outline-offset: 4px; border-radius: 2px; }
+    .wrap { width: min(1180px, calc(100% - 2.5rem)); margin-inline: auto; }
+    .masthead {
+      color: #f5faff;
+      background: radial-gradient(ellipse at 80% 5%, #16466a 0%, transparent 56%), linear-gradient(130deg, var(--navy), var(--navy-2));
+      border-bottom: 4px solid var(--cyan);
+      padding: 2.7rem 0 3.1rem;
+    }
+    .brand {
+      margin: 0 0 1.35rem;
+      color: #b8dff5;
+      font-size: .79rem;
+      font-weight: 750;
+      letter-spacing: .13em;
+      text-transform: uppercase;
+    }
+    h1, h2, h3, p { margin-top: 0; }
+    h1 {
+      font-size: clamp(2.25rem, 5vw, 3.65rem);
+      font-weight: 780;
+      letter-spacing: -.045em;
+      line-height: 1.12;
+      margin-bottom: .65rem;
+    }
+    .app-title {
+      color: #f5faff;
+      font-size: clamp(1.05rem, 2.5vw, 1.45rem);
+      font-weight: 650;
+      margin-bottom: .85rem;
+    }
+    .intro { max-width: 48rem; color: #d1e1ed; margin-bottom: 0; }
+    .layout {
+      display: grid;
+      grid-template-columns: 240px minmax(0, 1fr);
+      align-items: start;
+      gap: 2rem;
+      padding-block: 2rem 3rem;
+    }
+    .navigation {
+      position: sticky;
+      top: 1.25rem;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 1.15rem;
+    }
+    .navigation h2 {
+      margin-bottom: .6rem;
+      font-size: .86rem;
+      letter-spacing: .075em;
+      text-transform: uppercase;
+    }
+    .navigation ol { margin: 0; padding-left: 1.25rem; font-size: .87rem; line-height: 1.38; }
+    .navigation li { margin: .7rem 0; color: var(--muted); }
+    .navigation a { color: var(--ink); text-decoration: none; }
+    .navigation a:hover { color: var(--blue); text-decoration: underline; }
+    article {
+      min-width: 0;
+      padding: clamp(1.25rem, 3.7vw, 2.75rem);
+      background: var(--surface);
+      border-radius: 18px;
+      border: 1px solid var(--line);
+      box-shadow: 0 8px 28px #0b274c08;
+    }
+    .metadata { display: flex; flex-wrap: wrap; gap: .8rem 1.75rem; margin: 0 0 1.4rem; }
+    .metadata div { min-width: 8rem; }
+    .metadata dt { color: var(--muted); font-weight: 600; font-size: .76rem; }
+    .metadata dd { font-size: .92rem; font-weight: 650; margin: 0; }
+    .summary {
+      background: var(--tint);
+      border: 1px solid #d3e6f3;
+      border-left: 4px solid #1689bd;
+      border-radius: 9px;
+      margin: 1.7rem 0 .5rem;
+      padding: 1.1rem 1.25rem;
+    }
+    .summary h2 { font-size: 1.07rem; line-height: 1.4; margin-bottom: .6rem; }
+    .summary ul { margin-bottom: 0; }
+    section { border-top: 1px solid var(--line); margin-top: 2rem; padding-top: 1.75rem; }
+    section h2 { font-size: clamp(1.22rem, 2.4vw, 1.48rem); line-height: 1.32; letter-spacing: -.02em; margin-bottom: .95rem; }
+    section h3 { font-size: 1.05rem; line-height: 1.4; margin: 1.25rem 0 .5rem; color: #174968; }
+    p { margin-bottom: .85rem; }
+    p:last-child { margin-bottom: 0; }
+    ul { margin: .4rem 0 1rem; padding-left: 1.35rem; }
+    li { margin-bottom: .5rem; }
+    li::marker { color: #267da6; }
+    .data-grid, .contact-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .8rem; margin: 1rem 0; }
+    .data-card, .contact-card {
+      background: #f8fafc;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 1rem 1.1rem;
+    }
+    .data-card h3, .contact-card h3 { color: #174968; font-size: .99rem; margin: 0 0 .45rem; }
+    .data-card p, .contact-card p { font-size: .93rem; }
+    .contact-card a { display: inline-block; }
+    .note { padding: .85rem 1.1rem; border-radius: 8px; background: #f1f5f9; border-left: 3px solid #64829e; margin: 1rem 0; }
+    .footer {
+      background: var(--navy);
+      color: #d5e1ee;
+      padding: 1.7rem 0;
+      font-size: .87rem;
+      border-top: 3px solid var(--cyan);
+    }
+    .footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .65rem 1rem; }
+    .footer a { color: #91dcff; }
+    @media (max-width: 850px) {
+      .layout { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
+      .navigation { position: static; }
+      .navigation ol { columns: 2; column-gap: 2rem; }
+      .navigation li { break-inside: avoid; }
+    }
+    @media (max-width: 540px) {
+      .wrap { width: calc(100% - 1.35rem); }
+      .masthead { padding: 1.75rem 0 2rem; }
+      .layout { padding-block: 1rem 1.5rem; }
+      .navigation ol { columns: 1; }
+      .data-grid, .contact-grid { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { font-size: 10.5pt; background: white; color: #111; }
+      .wrap { width: 100%; }
+      .masthead, .footer { background: white; color: #111; padding: 0 0 .7rem; border-color: #888; }
+      .brand, .app-title, .intro, .footer a { color: #111; }
+      .layout { display: block; padding-block: 1rem; }
+      .navigation { display: none; }
+      article { box-shadow: none; border: 0; padding: 0; }
+      h2, h3 { break-after: avoid; }
+      .data-card, .contact-card, .summary { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <header class="masthead" id="top">
+    <div class="wrap">
+      <p class="brand">Madhushan Studios</p>
+      <h1>Privacy Policy</h1>
+      <p class="app-title">BZL Arena: Battle Zone Local</p>
+      <p class="intro">How we handle your information when you play solo, connect with nearby players, save battle results, watch rewarded ads or purchase Premium.</p>
+    </div>
+  </header>
+
+  <main class="wrap layout">
+    <nav class="navigation" aria-label="Privacy policy contents">
+      <h2>Contents</h2>
+      <ol>
+        <li><a href="#local-data">Information on your device</a></li>
+        <li><a href="#multiplayer">Local multiplayer</a></li>
+        <li><a href="#permissions">Device permissions</a></li>
+        <li><a href="#ads">Advertising and rewards</a></li>
+        <li><a href="#billing">Purchases and subscriptions</a></li>
+        <li><a href="#screenshots">Match-result screenshots</a></li>
+        <li><a href="#sharing">How information is used and shared</a></li>
+        <li><a href="#retention">Retention and security</a></li>
+        <li><a href="#rights">Privacy choices and rights</a></li>
+        <li><a href="#children">Children's privacy</a></li>
+        <li><a href="#changes">Policy updates</a></li>
+        <li><a href="#contact">Contact us</a></li>
+      </ol>
+    </nav>
+
+    <article aria-label="BZL Arena privacy policy">
+      <dl class="metadata">
+        <div><dt>Last updated</dt><dd><time datetime="2026-12-30">30 December 2026</time></dd></div>
+        <div><dt>Publisher</dt><dd>Madhushan Studios</dd></div>
+        <div><dt>Country</dt><dd>Sri Lanka</dd></div>
+      </dl>
+      <p><strong>BZL Arena: Battle Zone Local</strong> (the “App”) is developed and maintained by P.V. Nimantha Madhushan and P.V. Ruwantha Madhushan, operating as Madhushan Studios (“we”, “us” or “our”). This Privacy Policy describes how information is accessed, used, stored and shared when you use the App on Android, including the third-party services that support its features.</p>
+      <p>The App is designed around offline solo play and nearby local multiplayer. You do not need to create a separate App account. Internet-dependent features, including advertising and purchase verification, may communicate with Google services even though the core gameplay does not require online matchmaking.</p>
+      <aside class="summary" aria-label="Privacy at a glance">
+        <h2>Privacy at a glance</h2>
+        <ul>
+          <li>Game preferences and solo high scores are stored locally on your device.</li>
+          <li>Your callsign and relevant gameplay data are exchanged with nearby devices during multiplayer sessions.</li>
+          <li>Match-result screenshots are generated locally and are shared only when you choose to share them through the App.</li>
+          <li>Google services may process technical, advertising and purchase-related information as explained below.</li>
+        </ul>
+      </aside>
+
+      <section id="local-data">
+        <h2>1. Information stored on your device</h2>
+        <p>The App uses local storage to remember your progress and preferences, including the following:</p>
+        <div class="data-grid">
+          <div class="data-card">
+            <h3>Player identity and appearance</h3>
+            <p>Your chosen player name (callsign), hero appearance, selected equipment and custom AI bot profiles.</p>
+          </div>
+          <div class="data-card">
+            <h3>Game preferences and progress</h3>
+            <p>Solo high score, control layout and opacity, audio settings, performance preferences and other saved game options.</p>
+          </div>
+          <div class="data-card">
+            <h3>Rewards and Premium access</h3>
+            <p>Completed rewarded-ad progress, unlock expiry times, recognized product ownership, and timestamps used to check access and help detect incorrect device time.</p>
+          </div>
+          <div class="data-card">
+            <h3>Battle results</h3>
+            <p>Match information shown in results and optional screenshots created when you use the save or share feature.</p>
+          </div>
+        </div>
+        <p>We do not require your legal name, email address, telephone number, home address or date of birth to play. Please choose a callsign that does not reveal sensitive personal information. The local game data is not routinely uploaded to a Madhushan Studios game server; Android backup or device-transfer features may preserve some data, depending on your device configuration.</p>
+        <p>If you contact us, we receive the email address, message, attachments and other information you voluntarily provide. Please do not send unnecessary sensitive information when requesting support.</p>
+      </section>
+
+      <section id="multiplayer">
+        <h2>2. Nearby local multiplayer</h2>
+        <h3>Information exchanged with other players</h3>
+        <p>Multiplayer uses Google Play services' <strong>Nearby Connections</strong> technology to discover and connect to devices using supported short-range connectivity. Nearby devices can exchange match data without requiring an internet-hosted game server.</p>
+        <p>When hosting, joining or participating in a room, the App may advertise or exchange your chosen callsign, temporary connection and session identifiers, room settings, map votes, team assignments, avatar appearance, equipment, player movement and actions, game state and scores. This allows participating devices to display and synchronize the lobby and battle. A host's advertised callsign may be visible to nearby devices before a match begins.</p>
+        <p>Other players may see your callsign, appearance and battle results. Other participants may also save or share screenshots containing this information. We do not control copies made by other players. Play with trusted nearby participants and avoid including real-world contact details in your callsign.</p>
+        <h3>Google Nearby SDK diagnostics</h3>
+        <p>Google states that its Nearby SDK collects usage metrics to improve connectivity, including discovery and connection performance, reliability and throughput. It may associate those metrics with information such as the device model, country, system build and application package name. These service-level diagnostics are separate from the local exchange of battle data. You can manage the relevant collection through Android's Google usage and diagnostics settings where available.</p>
+        <p>Read the <a href="https://developers.google.com/nearby/connections/overview">Google Nearby Connections overview</a> for more information.</p>
+      </section>
+
+      <section id="permissions">
+        <h2>3. Device permissions and connectivity</h2>
+        <p>Permissions requested may vary with the version of Android and the features you use.</p>
+        <ul>
+          <li><strong>Bluetooth and nearby devices:</strong> used to advertise a multiplayer room, discover nearby players and exchange game information.</li>
+          <li><strong>Wi-Fi and nearby Wi-Fi devices:</strong> used to discover and connect to nearby devices and support the local connection.</li>
+          <li><strong>Location:</strong> the multiplayer connection setup requests location permission as part of nearby-device discovery. Android or Google Play services may require location access or enabled location services for this purpose. The App does not use location permission to display your GPS coordinates, track your movements in the real world or operate a location-based gameplay feature. Advertising services may separately estimate approximate location from IP information.</li>
+          <li><strong>Storage and media:</strong> used, where required by Android, to save or export a match-result screenshot to your device gallery. The App's screenshot feature does not need camera or microphone access.</li>
+          <li><strong>Internet and network state:</strong> used for ad requests, consent management, Google Play Billing, purchase ownership checks and connection checks. An internet-availability test may make a standard HTTPS request to a Google connectivity-check service; that service receives the network information necessary to handle the request, such as the connecting IP address.</li>
+        </ul>
+        <p>You can review or revoke permissions through Android settings. Denying nearby-device or location permissions may prevent local multiplayer from connecting. Internet-dependent features may be unavailable offline; supported solo gameplay remains available without an internet connection.</p>
+      </section>
+
+      <section id="ads">
+        <h2>4. Advertising and rewarded access</h2>
+        <p>The App uses the Google Mobile Ads SDK (AdMob) to provide optional rewarded advertisements. Eligible locked heroes, guns, bombs and certain AI bot access may be unlocked by completing the required number of advertisements. Unlocks are generally valid for 24 hours after the final qualifying ad. Rewards are in-game access only and have no cash value.</p>
+        <p>Google's advertising and related consent services may process information when the App communicates with them. Depending on the SDK, ad configuration, regional requirements and device settings, this may include:</p>
+        <ul>
+          <li>IP addresses and approximate geographic location inferred from them;</li>
+          <li>App usage and interactions, including launches, taps, ad impressions and rewarded-video activity;</li>
+          <li>Technical diagnostics, such as crash and performance information;</li>
+          <li>Device or account identifiers available to the SDK, including advertising IDs and App Set IDs where permitted;</li>
+          <li>Advertising consent information and privacy preferences.</li>
+        </ul>
+        <p>Google and applicable advertising partners may process such information for delivering and measuring ads, advertising personalization where permitted, analytics, fraud prevention, security and compliance. The App uses Google's User Messaging Platform (UMP) to request updated consent information and show appropriate consent or privacy-options forms when required and available. You can manage available options through the App's ad privacy controls, Android advertising settings and <a href="https://myadcenter.google.com/">Google My Ad Center</a>. Limiting personalized ads does not necessarily prevent contextual advertising or processing needed for measurement, security or fraud prevention.</p>
+        <p>Watching a rewarded ad is optional. Users may play with available free content or choose an optional Premium purchase. Active paid access to items included in a Premium plan does not require rewarded ads for those items.</p>
+        <p>For the provider's disclosures, see <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Google Mobile Ads SDK data disclosure</a>, <a href="https://policies.google.com/privacy">Google's Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps and websites that use its services</a>.</p>
+      </section>
+
+      <section id="billing">
+        <h2>5. Premium purchases and subscriptions</h2>
+        <p>Optional purchases are processed through Google Play Billing. The App may offer recurring Monthly and Yearly Premium subscriptions and a one-time Lifetime Premium purchase. Available content, pricing and applicable terms are displayed in the App and in Google Play before checkout.</p>
+        <p>The billing integration may access product identifiers, purchase tokens, purchase or transaction status, subscription information and ownership information to acknowledge purchases, restore eligible purchases and determine access. Ownership checks may occur at startup, periodically while the App is in use, and when you request restoration. A local cache of recognized entitlements and verification timestamps helps support offline access; subscription access may require renewed verification.</p>
+        <p>We do not directly collect or store your payment card details, bank account details, card security code or Google account password. Google Play handles payment processing and maintains its own transaction records under <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</p>
+        <p>Manage or cancel recurring subscriptions through <a href="https://play.google.com/store/account/subscriptions">Google Play Subscriptions</a>. Recurring subscriptions renew according to their purchase terms unless cancelled. Refunds, expiration or revocation may affect access when an updated purchase status is recognized. Lifetime Premium is a non-recurring purchase, subject to the corresponding purchase terms.</p>
+        <p class="note"><strong>Important:</strong> Uninstalling the App or clearing its storage does not cancel a Google Play subscription. You must manage cancellation through Google Play. See <a href="https://support.google.com/googleplay/answer/7018481">Google's subscription help</a>.</p>
+      </section>
+
+      <section id="screenshots">
+        <h2>6. Match-result screenshots and sharing</h2>
+        <p>When you select the save or share option on a results screen, the App can create a PNG screenshot of the battle results. It may include visible player callsigns, scores, teams and other details displayed in those results. A local copy may be stored in an App-specific documents folder.</p>
+        <p>Saving to your gallery creates a separate image outside the App's private storage. Sharing opens the Android sharing interface, allowing you to select an available recipient or service. We do not automatically upload these screenshots to our own servers. Once a screenshot is shared, its handling is subject to the recipient's or selected service's practices. Please respect the privacy of other players when sharing results.</p>
+        <p>The App's match-result capture feature captures the in-game results interface, not camera footage or microphone recordings.</p>
+      </section>
+
+      <section id="sharing">
+        <h2>7. How information is used and shared</h2>
+        <p>Information is used to run and personalize the game, synchronize nearby battles, maintain scores and settings, create requested screenshots, deliver rewarded access, manage purchases, support connectivity, resolve technical problems, improve service reliability and respond to privacy or support enquiries.</p>
+        <p>Information may be disclosed to or processed by the following categories of recipients:</p>
+        <div class="data-grid">
+          <div class="data-card">
+            <h3>Nearby participants and their devices</h3>
+            <p>Receive callsigns and gameplay information needed for the multiplayer room and match.</p>
+          </div>
+          <div class="data-card">
+            <h3>Google Play services / Nearby</h3>
+            <p>Enable nearby communication and may collect SDK-level connectivity and device diagnostics.</p>
+          </div>
+          <div class="data-card">
+            <h3>Google AdMob and UMP</h3>
+            <p>Provide advertising, manage privacy choices, measure performance and help prevent abuse. Applicable advertising partners may also receive data.</p>
+          </div>
+          <div class="data-card">
+            <h3>Google Play Billing</h3>
+            <p>Processes payments, subscription status and purchase restoration or verification information.</p>
+          </div>
+          <div class="data-card">
+            <h3>Services you choose to use</h3>
+            <p>Gallery, system sharing, backup or other apps may handle content according to your actions and device settings.</p>
+          </div>
+          <div class="data-card">
+            <h3>Legal and safety purposes</h3>
+            <p>Information we hold may be disclosed when legally required or reasonably necessary to protect rights, safety or security.</p>
+          </div>
+        </div>
+        <p>Local storage (including Hive), the Flutter and Flame frameworks, and screenshot-handling libraries support the App's features. They are distinct from the Google online services described above. Where applicable, advertising-related disclosures may be treated as sharing or targeted advertising under local privacy law. Available controls are described in Section 9.</p>
+      </section>
+
+      <section id="retention">
+        <h2>8. Data retention and security</h2>
+        <ul>
+          <li><strong>Local preferences, scores and profiles:</strong> generally remain until changed, cleared or removed from App storage.</li>
+          <li><strong>Multiplayer session data:</strong> used to manage the current connection, lobby and match; displayed results may remain available during the results flow. Other players may independently retain information they received or captured.</li>
+          <li><strong>Reward and purchase access records:</strong> may remain on the device to enforce expiration, restore access or recognize purchase status, including after a temporary unlock expires, until updated or cleared.</li>
+          <li><strong>Screenshots:</strong> private App copies may remain until deleted through available storage controls or App data is cleared. Exported gallery copies and shared or backed-up files may remain independently until deleted from their respective locations.</li>
+          <li><strong>Support correspondence:</strong> retained only as reasonably necessary to respond, resolve issues, protect rights or satisfy applicable legal obligations.</li>
+          <li><strong>Google service data:</strong> subject to Google's applicable retention policies, settings and legal obligations; removing local App data does not necessarily delete this information.</li>
+        </ul>
+        <p>We use the operating system's application-storage and permission protections to handle local data. Nearby Connections provides encrypted connections; however, other connected players can receive the game data necessary to participate. Google's Mobile Ads SDK uses encrypted network transmission for information it collects. No method of storage or communication can guarantee complete security.</p>
+        <p>Google and other external services you choose may process information in other countries under their own policies and applicable data-transfer requirements. Backup or device migration may preserve local data where enabled.</p>
+      </section>
+
+      <section id="rights">
+        <h2>9. Privacy choices and user rights</h2>
+        <ul>
+          <li><strong>Player identity:</strong> change your callsign in the setup screens. Changes do not remove information already received or saved by other players.</li>
+          <li><strong>Permissions:</strong> manage or revoke the App's permissions in Android settings. Local multiplayer or media export may be limited when the relevant permissions are denied.</li>
+          <li><strong>Local information:</strong> clear the App's storage in Android settings or uninstall the App to remove its private local records in the ordinary course. This may reset your preferences, high score, customizations and ad unlocks. Eligible paid purchases may be restored through Google Play. Delete exported screenshots separately.</li>
+          <li><strong>Advertising and diagnostics:</strong> manage the App's available ad privacy options, Android ad ID and advertising settings, <a href="https://myadcenter.google.com/">My Ad Center</a> and Google usage and diagnostics settings.</li>
+          <li><strong>Google Play purchases:</strong> use the App's purchase restoration feature or manage your purchases and subscriptions in Google Play.</li>
+        </ul>
+        <p>Depending on your location and applicable law, you may have rights to access, correct or delete personal information, obtain a copy, restrict or object to processing, withdraw consent or complain to a relevant privacy authority. Where applicable, requests relating to information we control can be submitted using the contact details in Section 12. We will review requests in accordance with applicable law and may reasonably verify identity if needed to protect privacy.</p>
+        <p>The App does not provide a separate account that requires account deletion. For data held by Google or another selected service, you may need to use that provider's privacy controls or contact it directly. See <a href="https://myaccount.google.com/data-and-privacy">Google Account privacy settings</a>.</p>
+      </section>
+
+      <section id="children">
+        <h2>10. Children's privacy</h2>
+        <p>BZL Arena is an action game featuring fictional combat. Review the applicable age rating and audience information on its Google Play listing before allowing a child to use the App. The App does not require a separate account or ask players to submit their real names, dates of birth or contact details to play. A player-selected callsign can be visible to nearby participants, and Google services may process the technical and advertising information described in this policy.</p>
+        <p>Parents and guardians should supervise children's use of multiplayer, sharing, permissions, ads and purchases where appropriate. If you believe a child's information has been handled improperly, please contact us. We will review the concern and take appropriate action under applicable law. The processing of children's information, including advertising, is subject to applicable children's privacy requirements.</p>
+      </section>
+
+      <section id="changes">
+        <h2>11. Changes to this Privacy Policy</h2>
+        <p>We may update this policy when the App, its features, third-party services, data practices or applicable requirements change. The revision date at the top indicates when the policy was last updated. Where required, we will provide additional notice or seek consent before implementing changes that require it.</p>
+      </section>
+
+      <section id="contact">
+        <h2>12. Contact us</h2>
+        <p>If you have a question about this Privacy Policy, want to make a privacy request or need help with the App, contact the developers and co-owners of Madhushan Studios:</p>
+        <div class="contact-grid">
+          <div class="contact-card">
+            <h3>P.V. Nimantha Madhushan</h3>
+            <p>Co-Owner &amp; Lead Developer<br><a href="mailto:01nimantha@gmail.com">01nimantha@gmail.com</a></p>
+          </div>
+          <div class="contact-card">
+            <h3>P.V. Ruwantha Madhushan</h3>
+            <p>Co-Owner &amp; Lead Developer<br><a href="mailto:01ruwantha@gmail.com">01ruwantha@gmail.com</a></p>
+          </div>
+        </div>
+        <p><strong>Publisher:</strong> Madhushan Studios, Sri Lanka.<br>
+        <strong>Developer website:</strong> <a href="https://01nimantha.github.io/madhushan-studios/">Madhushan Studios</a></p>
+      </section>
+    </article>
+  </main>
+  <footer class="footer">
+    <div class="wrap">
+      <span>© 2026 Madhushan Studios · BZL Arena: Battle Zone Local</span>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+</body>
+</html>
